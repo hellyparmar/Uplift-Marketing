@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.ipynb_checkpoints/
+
+# Data
+# We exclude raw data since they are massive (transcript.json is ~40MB)
+# The data_loader.py will automatically download it on execution.
+data/raw/portfolio.json
+data/raw/profile.json
+data/raw/transcript.json
+data/raw/*.parquet
+data/processed/
+data/processed/*.parquet
+
+# ML Outputs & Temporary logs
+*.pkl
+*.log
+modeling_output.log
+
+# System files
+.DS_Store
+Thumbs.db

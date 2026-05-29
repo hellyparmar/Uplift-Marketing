@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+causalml
+econml
+shap
+jupyterlab
+joblib
+scipy
+pyarrow
+fastparquet
+requests
+pytest
